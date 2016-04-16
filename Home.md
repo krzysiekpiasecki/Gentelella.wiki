@@ -6,6 +6,8 @@ Gentelella Admin theme is a free to use Bootstrap admin template integrated into
 
 >Theme uses several libraries for charts, calendar, from validation, wizard style interface, off-canvas navigation menu, text forms, date range, upload area, form autocomplete, range slider, progress bars, notifications and much more.
 
+[Original author of the template](https://github.com/puikinsh/gentelella)
+
 # Instalation
 
 Run the shell commands:
