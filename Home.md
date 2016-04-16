@@ -23,7 +23,7 @@ Run shell commands
 
 ```
 
-Type the URL in a your web browser
+Type the URL in your web browser
 
 ```
 
