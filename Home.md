@@ -4,3 +4,28 @@
 >Gentellela Admin is a free to use Bootstrap admin template. This template uses the default Bootstrap 3 styles along with a variety of powerful jQuery plugins and tools to create a powerful framework for creating admin panels or back-end dashboards.
 
 >Theme uses several libraries for charts, calendar, from validation, wizard style interface, off-canvas navigation menu, text forms, date range, upload area, form autocomplete, range slider, progress bars, notifications and much more.
+
+# Instalation
+
+1. Open the terminal
+2. Change the current directory to your project's home
+3. Run the shell commands
+
+```bash
+
+
+    $ git clone https://github.com/SymfonyCollection/Gentelella.git
+    $ cd Gentelella
+    $ composer install
+    $ php bin/console server:run 127.0.0.1:8080
+
+
+```
+
+After the server was stared type the location in a your web browser
+
+```
+
+    127.0.0.1:8080
+
+```
