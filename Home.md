@@ -23,7 +23,7 @@ Run the shell commands:
 
 ```
 
-Type the location in a your web browser
+Type the URL in a your web browser
 
 ```
 
