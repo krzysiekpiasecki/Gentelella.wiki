@@ -15,7 +15,7 @@ Run the shell commands:
 ```bash
 
 
-    $ git clone https://github.com/SymfonyCollection/Gentelella.git
+    $ git clone https://github.com/krzysiekpiasecki/Gentelella.git
     $ cd Gentelella
     $ composer install
     $ php bin/console server:run 127.0.0.1:8080
