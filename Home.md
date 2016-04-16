@@ -9,7 +9,7 @@
 
 1. Open the terminal
 2. Change the current directory to your project's home
-3. Run the shell commands
+3. Run the shell commands:
 
 ```bash
 
