@@ -8,7 +8,7 @@ Gentelella Admin theme is a free to use Bootstrap admin template integrated into
 
 [Original author of the template](https://github.com/puikinsh/gentelella)
 
-# Manual instalation
+# Installing and running the Gentelella
 
 Run shell commands
 
