@@ -33,7 +33,7 @@ Type the URL in your web browser
 
 # Run tests
 
-From the root of Gentelella project run command
+From the root of Gentelella project run shell command
 
 ```bash
 
