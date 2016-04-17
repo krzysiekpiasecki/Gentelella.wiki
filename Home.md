@@ -33,10 +33,11 @@ Type the URL in your web browser
 
 # Run tests
 
+From the root of Gentelella project run command
+
 ```bash
 
 
-    $ cd Gentelella
     $ php ./vendor/bin/phpunit
 
 
