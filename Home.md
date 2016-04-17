@@ -10,7 +10,7 @@ Gentelella Admin theme is a free to use Bootstrap admin template integrated into
 
 # Installing and running the Gentelella
 
-Running shell commands
+Run shell commands
 
 ```bash
 
@@ -31,7 +31,7 @@ Type the URL in your web browser
 
 ```
 
-# Run tests
+# Running tests
 
 From the root of Gentelella project run shell command
 
