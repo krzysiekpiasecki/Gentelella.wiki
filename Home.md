@@ -30,3 +30,14 @@ Type the URL in your web browser
     http://127.0.0.1:8080
 
 ```
+
+# Run tests
+
+```bash
+
+
+    $ cd Gentelella
+    $ php ./vendor/bin/phpunit
+
+
+```
