@@ -40,3 +40,14 @@ From the root of Gentelella project run shell command
 
 
 ```
+
+
+# Roadmap
+
+v1.2
+- Update to next release of gentelella template,
+- Installing assets via bower.
+
+v2.0
+- Integration with MenuBundle,
+- Integration with UserBundle.
