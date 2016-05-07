@@ -41,6 +41,30 @@ From the root of Gentelella project run shell command
 
 ```
 
+# Preview
+
+### /admin
+Entry point for developers with a single blank page
+
+![Site](https://github.com/krzysiekpiasecki/Gentelella/blob/master/site_page.png)
+
+### /template
+Original Gentelella template for quick preview during development
+
+![Site](https://github.com/krzysiekpiasecki/Gentelella/blob/master/template_page.png)
+
+### 404 page 
+Integrated into an application in a production mode
+
+![Site](https://github.com/krzysiekpiasecki/Gentelella/blob/master/404_page.png)
+
+### 500 page 
+
+Integrated into an application in a production mode
+![Site](https://github.com/krzysiekpiasecki/Gentelella/blob/master/500_page.png)
+
+
+
 
 # Roadmap
 
