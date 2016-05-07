@@ -70,7 +70,8 @@ Integrated into an application in a production mode
 
 #### v1.2
 - Update to next release of gentelella template,
-- Installing assets via bower.
+- Installing assets via bower,
+- Adding 403 page.
 
 #### v2.0
 - Integration with MenuBundle,
