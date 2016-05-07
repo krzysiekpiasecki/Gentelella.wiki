@@ -41,7 +41,7 @@ From the root of Gentelella project run shell command
 
 ```
 
-# Preview
+# Preview of Gentelella
 
 ### /admin
 Entry point for developers with a single blank page
