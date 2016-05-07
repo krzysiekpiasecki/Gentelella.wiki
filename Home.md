@@ -77,3 +77,4 @@ Integrated into an application in a production mode
 #### v2.0
 - Integration with MenuBundle,
 - Integration with UserBundle.
+- Integration with Gravatar.com
