@@ -69,9 +69,9 @@ Integrated into an application in a production mode
 # Roadmap
 
 #### v1.2
-- Update to next release of gentelella template,
-- Installing assets via bower,
-- Installing as project via composer,
+- Update to next release of Gentelella template,
+- Installing assets via Bower,
+- Installing as project via Composer,
 - Adding 403 page.
 
 #### v2.0
