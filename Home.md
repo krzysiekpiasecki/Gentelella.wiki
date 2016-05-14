@@ -8,6 +8,8 @@ Gentelella Admin theme is a free to use Bootstrap admin template developed and m
 
 # Installing and running the Gentelella
 
+### Manual installation
+
 Run shell commands
 
 ```bash
