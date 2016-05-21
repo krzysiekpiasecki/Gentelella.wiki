@@ -49,7 +49,7 @@ From the root of Gentelella project run shell command
 
 ```
 
-# Include
+# Inside the project
 
 - Base application layout for quick start.
 - Full template preview inside an application.
