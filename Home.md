@@ -18,6 +18,7 @@ Run shell commands
     $ git clone https://github.com/krzysiekpiasecki/Gentelella.git
     $ cd Gentelella
     $ composer install
+    $ bower install
     $ php bin/console server:run 127.0.0.1:8080 [--env=prod]
 
 
@@ -29,6 +30,11 @@ Type the URL in your web browser
 
     http://127.0.0.1:8080
 
+```
+
+##### ! Bower
+```html
+If you are not familiar with bower manager visit the site http://bower.io
 ```
 
 # Running tests
@@ -43,30 +49,13 @@ From the root of Gentelella project run shell command
 
 ```
 
-# Preview of Gentelella
+# Include
 
-### /admin
-Entry point for developers with a single blank page
-
-![Site](https://github.com/krzysiekpiasecki/Gentelella/blob/master/site_page.png)
-
-### /template
-Original Gentelella template for quick preview during development
-
-![Site](https://github.com/krzysiekpiasecki/Gentelella/blob/master/template_page.png)
-
-### 404 page 
-Integrated into an application in a production mode
-
-![Site](https://github.com/krzysiekpiasecki/Gentelella/blob/master/404_page.png)
-
-### 500 page 
-
-Integrated into an application in a production mode
-![Site](https://github.com/krzysiekpiasecki/Gentelella/blob/master/500_page.png)
-
-
-
+- Base application layout for quick start.
+- Full template preview inside an application.
+- Switching between application and template.
+- Error pages 403, 404, 500 (development and production)
+- Managing front-end assets with bower
 
 # Roadmap
 
