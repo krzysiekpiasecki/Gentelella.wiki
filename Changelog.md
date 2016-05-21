@@ -1,12 +1,12 @@
 # Changelog
 
-#### Version 1.0.0
+#### Version 1.0
 
 - Base application layout
 - Preview of Gentelella 1.0.0 inside an application
 
 
-#### Version 1.1.0
+#### Version 1.1
 
 - Update to version 1.1.0
 
