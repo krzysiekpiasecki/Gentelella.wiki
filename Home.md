@@ -43,7 +43,7 @@ Type the URL in your web browser
 
 ##### ! Bower
 ```html
-If you are not familiar with bower manager visit the site http://bower.io
+    If you are not familiar with bower manager visit the site http://bower.io
 ```
 
 # Running tests
