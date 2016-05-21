@@ -16,6 +16,10 @@ Gentelella Admin theme is a free to use Bootstrap admin template developed and m
 - Handling errors with Gentelella error pages (development and production).
 - Managing front-end assets with the bower.
 
+# Gentelella preview
+
+Before you want to install the Gentelella template inside a Symfony framework take a look into the original [Gentelella template](https://colorlib.com/polygon/gentelella/index.html)
+
 
 # Installing and running the Gentelella
 
