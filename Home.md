@@ -41,7 +41,7 @@ Type the URL in your web browser
     http://127.0.0.1:8080
 ```
 
-##### ! Bower
+__! Bower__
 ```html
     If you are not familiar with bower manager visit the site http://bower.io
 ```
