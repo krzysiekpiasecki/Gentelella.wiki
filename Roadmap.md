@@ -16,11 +16,11 @@ Update to version 1.1.0
 #### Version 1.2
 
 ```
-- Update to version 1.2.0 of Gentelella template
-- Installing assets via Bower
-- Installing project via Composer
-- Adding 403 page
-- Deploying on Heroku
+Update to version 1.2.0 of Gentelella template
+Installing assets via Bower
+Installing project via Composer
+Adding 403 page
+Deploying on Heroku
 ```
 
 # Roadmap
