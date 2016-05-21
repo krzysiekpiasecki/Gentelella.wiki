@@ -54,5 +54,5 @@ From the root of Gentelella project run shell command
 - Base application layout for quick start.
 - Full template preview inside an application.
 - Switching between application and template.
-- Error pages 403, 404, 500 (development and production)
-- Managing front-end assets with bower
+- Error pages 403, 404, 500 (development and production).
+- Managing front-end assets with bower.
