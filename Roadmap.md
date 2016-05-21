@@ -2,12 +2,16 @@
 
 #### Version 1.0.0
 
-- Base application layout
-- Preview of Gentelella 1.0.0 inside an application
+```
+Base application layout
+Preview of Gentelella 1.0.0 inside an application
+```
 
 #### Version 1.1.0
 
-- Update to version 1.1.0
+```
+Update to version 1.1.0
+```
 
 #### Version 1.2
 
@@ -24,4 +28,3 @@
 - Integration with UserBundle
 - Integration with MenuBundle
 - Integration with Gravatar.com
-
