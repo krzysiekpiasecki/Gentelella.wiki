@@ -3,7 +3,7 @@
 #### Version 1.0
 
 - Base application layout
-- Preview of Gentelella 1.0.0 inside an application
+- Preview of full Gentelella template inside an application
 
 
 #### Version 1.1
