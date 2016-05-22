@@ -7,14 +7,14 @@ Gentelella Admin theme is a free to use Bootstrap admin template developed and m
 >Theme uses several libraries for charts, calendar, from validation, wizard style interface, off-canvas navigation menu, text forms, date range, upload area, form autocomplete, range slider, progress bars, notifications and much more.
 
 
-# Inside the application
+# Inside the repository
 
-- Symfony 3.x full stack framework.
-- Base application layout based on Gentelella template for quick start.
-- Gentelella full template preview.
-- Switching between the application and the template.
-- Handling errors with Gentelella error pages (development and production).
-- Managing front-end assets with the bower.
+- Symfony 3.x full stack framework
+- Generic Symfony application layout based on Gentelella template for quick start
+- Preview of full Gentelella template
+- Switching between the application and the template
+- Handling application errors with Gentelella error pages (development and production)
+- Managing front-end assets with the Bower
 
 # Gentelella preview
 
