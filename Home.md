@@ -21,8 +21,7 @@ Before you want to install the Gentelella template inside a Symfony framework [s
 
 __! BOWER REQUIRED__
 ```html
-    You must have Bower installed. If you are not familiar with Bower manager
-    visit the site http://bower.io
+    If you are not familiar with Bower manager visit the site http://bower.io
 ```
 
 ### Shell commands
