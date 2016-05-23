@@ -31,7 +31,7 @@ __! BOWER REQUIRED__
     $ git clone https://github.com/krzysiekpiasecki/Gentelella.git
     $ cd Gentelella
     $ composer install
-    $ php bin/console server:run 127.0.0.1:8080 [--env=prod]
+    $ php bin/console server:run 127.0.0.1:8080 --env=prod
 
 ```
 
