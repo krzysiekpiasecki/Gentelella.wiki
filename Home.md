@@ -41,7 +41,7 @@ Type the URL in your web browser
     http://127.0.0.1:8080
 ```
 
-### 2. Using composer
+### Using composer
 
 ```bash
     $ composer create-project krzysiekpiasecki/gentelella
