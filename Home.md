@@ -27,8 +27,6 @@ __! Bower__
 
 ### Manual installation
 
-Run shell commands
-
 ```bash
     $ git clone https://github.com/krzysiekpiasecki/Gentelella.git
     $ cd Gentelella
