@@ -24,15 +24,25 @@ __! BOWER REQUIRED__
     If you are not familiar with Bower manager visit the site http://bower.io
 ```
 
-### Using shell commands
+### Installing with shell commands
 
 ```bash
 
     $ git clone https://github.com/krzysiekpiasecki/Gentelella.git
     $ cd Gentelella
     $ composer install
-    $ php bin/console server:run 127.0.0.1:8080 --env=prod
 
+```
+
+### Installing with the Composer
+
+```bash
+    $ composer create-project krzysiekpiasecki/gentelella
+```
+
+### Running the application
+```bash
+    $ php bin/console server:run 127.0.0.1:8080 --env=prod
 ```
 
 Type the URL in your web browser
@@ -40,18 +50,6 @@ Type the URL in your web browser
 ```
     http://127.0.0.1:8080
 ```
-
-### Using composer
-
-```bash
-    $ composer create-project krzysiekpiasecki/gentelella
-```
-
-
-
-
-
-
 
 # Running tests
 
