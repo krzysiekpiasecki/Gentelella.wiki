@@ -25,17 +25,12 @@ __! Bower__
     visit the site http://bower.io
 ```
 
-### Manual installation
+### Shell installation
 
 ```bash
     $ git clone https://github.com/krzysiekpiasecki/Gentelella.git
     $ cd Gentelella
     $ composer install
-```
-
-##### Running the application
-
-```bash
     $ php bin/console server:run 127.0.0.1:8080 [--env=prod]
 ```
 
