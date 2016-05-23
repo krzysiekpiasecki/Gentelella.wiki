@@ -14,7 +14,7 @@ Before you want to install the Gentelella template inside a Symfony framework [s
 - Preview of full Gentelella template
 - Switching between the application and the template
 - Handling application errors with Gentelella error pages (development and production)
-- Managing front-end assets with the Bower
+- Managing front-end assets with the Bower manager via bower.json file
 
 
 # Installing and running the Gentelella
