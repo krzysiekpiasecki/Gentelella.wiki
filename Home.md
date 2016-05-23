@@ -42,7 +42,7 @@ Type the URL in your web browser
 
 __! Bower__
 ```html
-    If you are not familiar with bower manager visit the site http://bower.io
+    You must have Bower installed. If you are not familiar with Bower manager visit the site http://bower.io
 ```
 
 # Running tests
