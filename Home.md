@@ -25,7 +25,7 @@ __! Bower__
     visit the site http://bower.io
 ```
 
-### Shell installation
+### Shell commands
 
 ```bash
     $ git clone https://github.com/krzysiekpiasecki/Gentelella.git
