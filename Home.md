@@ -19,23 +19,23 @@ Before you want to install the Gentelella template inside a Symfony framework [s
 
 # Installing and running the Gentelella
 
-### Manual installation
-
 __! Bower__
 ```html
     You must have Bower installed. If you are not familiar with Bower manager
     visit the site http://bower.io
 ```
 
+### Manual installation
+
 Run shell commands
 
 ```bash
-
-
     $ git clone https://github.com/krzysiekpiasecki/Gentelella.git
     $ cd Gentelella
     $ composer install
 ```
+
+### Running the application
 
 ```bash
     $ php bin/console server:run 127.0.0.1:8080 [--env=prod]
