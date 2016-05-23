@@ -24,7 +24,7 @@ __! BOWER REQUIRED__
     If you are not familiar with Bower manager visit the site http://bower.io
 ```
 
-### Shell commands
+### Using shell commands
 
 ```bash
 
@@ -40,6 +40,17 @@ Type the URL in your web browser
 ```
     http://127.0.0.1:8080
 ```
+
+### 2. Using composer
+
+```bash
+    $ composer create-project krzysiekpiasecki/gentelella
+```
+
+
+
+
+
 
 
 # Running tests
