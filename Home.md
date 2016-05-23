@@ -21,22 +21,24 @@ Before you want to install the Gentelella template inside a Symfony framework [s
 
 __! BOWER REQUIRED__
 ```html
-If you are not familiar with Bower manager visit the site http://bower.io
+    If you are not familiar with Bower manager visit the site http://bower.io
 ```
 
 ### Shell commands
 
 ```bash
-$ git clone https://github.com/krzysiekpiasecki/Gentelella.git
-$ cd Gentelella
-$ composer install
-$ php bin/console server:run 127.0.0.1:8080 [--env=prod]
+
+    $ git clone https://github.com/krzysiekpiasecki/Gentelella.git
+    $ cd Gentelella
+    $ composer install
+    $ php bin/console server:run 127.0.0.1:8080 [--env=prod]
+
 ```
 
 Type the URL in your web browser
 
 ```
-http://127.0.0.1:8080
+    http://127.0.0.1:8080
 ```
 
 
@@ -45,5 +47,5 @@ http://127.0.0.1:8080
 From the root of Gentelella project run shell command
 
 ```bash
-$ php ./vendor/bin/phpunit
+    $ php ./vendor/bin/phpunit
 ```
