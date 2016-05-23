@@ -30,6 +30,7 @@ __! Bower__
 Run shell commands
 
 ```bash
+    $ cd /PATH/TO/YOUR/WORKSPACE
     $ git clone https://github.com/krzysiekpiasecki/Gentelella.git
     $ cd Gentelella
     $ composer install
