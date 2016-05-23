@@ -30,13 +30,12 @@ __! Bower__
 Run shell commands
 
 ```bash
-    $ cd /PATH/TO/YOUR/WORKSPACE
     $ git clone https://github.com/krzysiekpiasecki/Gentelella.git
     $ cd Gentelella
     $ composer install
 ```
 
-### Running the application
+##### Running the application
 
 ```bash
     $ php bin/console server:run 127.0.0.1:8080 [--env=prod]
