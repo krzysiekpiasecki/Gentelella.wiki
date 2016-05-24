@@ -11,9 +11,9 @@ Before you want to install the Gentelella template inside a Symfony framework [s
 
 - Symfony 3.x full stack framework
 - Generic Symfony application layout based on Gentelella template for quick start
-- Preview of full Gentelella template
+- Preview of full original Gentelella template
 - Switching between the application and the template
-- Handling application errors with Gentelella error pages (development and production)
+- Handling application errors with Gentelella error templates
 - Managing front-end assets with the Bower manager via bower.json file
 
 
