@@ -17,6 +17,12 @@
 - Installing project via Composer
 - Adding 403 page
 
+#### Version 1.2.1
+
+- Published on heroku.com,
+- Fix HTML,
+- Minor changes of base template.
+- build file.
 
 # Roadmap
 
