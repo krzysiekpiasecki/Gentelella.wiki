@@ -28,7 +28,7 @@
 
 #### Version 1.3
 
-- Update next stable minor release
+- Update to next stable minor release
 
 #### Version 2.x
 - Integration with UserBundle
