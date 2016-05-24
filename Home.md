@@ -1,6 +1,6 @@
 #Gentelella
 
-Gentelella Admin theme is a free to use Bootstrap admin template developed and maintained by Colorlib and Aigars Silkalns integrated into Symfony full stack framework.
+Gentelella is a free to use Bootstrap admin template developed and maintained by Colorlib and Aigars Silkalns integrated into Symfony full stack framework.
 
 # Live demo
 
@@ -27,11 +27,8 @@ __! BOWER REQUIRED__
 ### Installing with the Composer
 
 ```bash
-    $ composer create-project krzysiekpiasecki/gentelella
-```
-
-### Running the application
-```bash
+    $ composer create-project krzysiekpiasecki/gentelella gentelella
+    $ cd gentelella
     $ php bin/console server:run 127.0.0.1:8080 --env=prod
 ```
 
