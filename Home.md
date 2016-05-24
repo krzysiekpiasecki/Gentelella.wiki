@@ -24,16 +24,6 @@ __! BOWER REQUIRED__
     If you are not familiar with Bower manager visit the site http://bower.io
 ```
 
-### Installing with shell commands
-
-```bash
-
-    $ git clone https://github.com/krzysiekpiasecki/Gentelella.git
-    $ cd Gentelella
-    $ composer install
-
-```
-
 ### Installing with the Composer
 
 ```bash
