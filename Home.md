@@ -24,7 +24,7 @@ __! BOWER REQUIRED__
     If you are not familiar with Bower manager visit the site http://bower.io
 ```
 
-### Installing with the Composer
+### Shell commands
 
 ```bash
     $ composer create-project krzysiekpiasecki/gentelella gentelella
