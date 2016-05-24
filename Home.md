@@ -7,7 +7,7 @@ Gentelella Admin theme is a free to use Bootstrap admin template developed and m
 Before you want to install the Gentelella template inside a Symfony framework [see the live demo](https://gentelella.herokuapp.com/admin/index).
 
 
-# Inside the repository
+# Inside the application
 
 - Symfony 3.x full stack framework
 - Generic Symfony application layout based on Gentelella template for quick start
