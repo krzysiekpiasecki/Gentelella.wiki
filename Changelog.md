@@ -24,6 +24,9 @@
 - Minor changes of base template.
 - build file.
 
+#### Version 1.2.2
+- Removed custom.js from error pages.
+
 #### Version 1.3.0
 
 - Update to Gentelella '1.3.0'
