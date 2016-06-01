@@ -24,11 +24,12 @@
 - Minor changes of base template.
 - build file.
 
+#### Version 1.3.0
+
+- Update to Gentelella '1.3.0'
+- Downgrade of PHPUnit to support php 5.5.9 - #19 (thanks @diegoacuna) .
+
 # Roadmap
-
-#### Version 1.3
-
-- Update to next stable minor release
 
 #### Version 2.x
 - Integration with UserBundle
