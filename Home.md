@@ -36,6 +36,17 @@ Type the URL in your web browser
     http://127.0.0.1:8080
 ```
 
+### Windows notice
+
+Composer.json include binary exec:
+
+```
+vendor/bin/phing install
+```
+
+The proper path for Win machines is "php vendor\\bin\\phing install".
+
+
 # Running tests
 
 From the root of Gentelella project run shell command
