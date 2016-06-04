@@ -44,7 +44,7 @@ Composer.json include binary exec:
 vendor/bin/phing install
 ```
 
-The proper path for Win machines is "php vendor\\bin\\phing install".
+The proper path for Win machines is ```"php vendor\\bin\\phing install"```.
 
 
 # Running tests
