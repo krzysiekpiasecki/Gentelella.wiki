@@ -14,41 +14,40 @@ Gentelella is a free to use Bootstrap admin template developed and maintained by
 
 <br>
 
+### Requirements
+
+- [PHP](http://php.net)
+- [Composer](https://getcomposer.org)
+- [Bower](http://bower.io) 
+
+<br>
 
 ### Inside the application
 
+- Symfony 3.x full stack framework
 
-Symfony 3.x full stack framework
+- Generic Symfony application layout based on Gentelella template for quick start
 
-Generic Symfony application layout based on Gentelella template for quick start
+- Preview of full original Gentelella template
 
-Preview of full original Gentelella template
+- Switching between the application and the original template preview
 
-Switching between the application and the original template preview
+- Handling application errors with Gentelella error templates
 
-Handling application errors with Gentelella error templates
-
-Managing front-end assets with the Bower manager via bower.json file
-
-<br>
-
-### Installing and running the Gentelella
-
-**BOWER REQUIRED** - If you are not familiar with Bower manager visit http://bower.io
+- Managing front-end assets with the Bower manager via bower.json file
 
 <br>
 
-To install and run the application execute the shell commands:
+### Installing and running the application
+
+
+To install and run the application locally execute the shell commands:
 
 ```bash
-    $ composer create-project krzysiekpiasecki/gentelella gentelella
-    $ cd gentelella
-    $ php bin/console server:run 127.0.0.1:8080 --env=prod
+$ composer create-project krzysiekpiasecki/gentelella gentelella
+$ cd gentelella
+$ php bin/console server:run 127.0.0.1:8080 --env=prod
 ```
-
-<br>
-
-After starting the http server type the URL in your web browser **http://127.0.0.1:8080**.
 
 <br>
 
@@ -57,7 +56,7 @@ After starting the http server type the URL in your web browser **http://127.0.0
 From the root of the application run the shell command:
 
 ```bash
-    $ php ./vendor/bin/phpunit
+$ php vendor/bin/phpunit
 ```
 
 <br>
@@ -69,8 +68,7 @@ The MIT License - Copyright (c) 2016 Krzysztof Piasecki
 
 ### Credits
 
-Gentelella - <a href='https://github.com/puikinsh/gentelella'>Template repository</a>
-
+Gentelella - <a href='https://github.com/puikinsh/gentelella'>Template main repository</a>
 
 
 
