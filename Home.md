@@ -1,28 +1,44 @@
-#Gentelella
+# Gentelella
 
 Gentelella is a free to use Bootstrap admin template developed and maintained by Colorlib and Aigars Silkalns integrated into Symfony web application framework.
 
-# Live demo
 
-Before you want to install the Gentelella template with the Symfony web application framework [see the live demo](https://gentelella.herokuapp.com/admin/index).
-
-
-# Inside the application
-
-- Symfony 3.x full stack framework
-- Generic Symfony application layout based on Gentelella template for quick start
-- Preview of full original Gentelella template
-- Switching between the application and the template
-- Handling application errors with Gentelella error templates
-- Managing front-end assets with the Bower manager via bower.json file
+![Template preview](http://krzysiekpiasecki.github.io/Gentelella/img/preview.png)
 
 
-# Installing and running the Gentelella
+<br>
 
-BOWER REQUIRED - If you are not familiar with Bower manager visit http://bower.io
+### Live demo
+
+[Live preview](https://gentelella.herokuapp.com/admin/index) is installed on Heroku.
+
+<br>
 
 
-### Shell commands
+### Inside the application
+
+
+Symfony 3.x full stack framework
+
+Generic Symfony application layout based on Gentelella template for quick start
+
+Preview of full original Gentelella template
+
+Switching between the application and the original template preview
+
+Handling application errors with Gentelella error templates
+
+Managing front-end assets with the Bower manager via bower.json file
+
+<br>
+
+### Installing and running the Gentelella
+
+**BOWER REQUIRED** - If you are not familiar with Bower manager visit http://bower.io
+
+<br>
+
+To install and run the application execute the shell commands:
 
 ```bash
     $ composer create-project krzysiekpiasecki/gentelella gentelella
@@ -30,23 +46,31 @@ BOWER REQUIRED - If you are not familiar with Bower manager visit http://bower.i
     $ php bin/console server:run 127.0.0.1:8080 --env=prod
 ```
 
-Type the URL in your web browser ```http://127.0.0.1:8080```
+<br>
 
-### Windows notice
+After starting the http server type the URL in your web browser **http://127.0.0.1:8080**.
 
-Composer.json include binary exec:
+<br>
 
-```
-vendor/bin/phing install
-```
+### Testing the application
 
-The proper path for Win machines is ```"php vendor\\bin\\phing install"```.
-
-
-# Running tests
-
-From the root of Gentelella project run shell command
+From the root of the application run the shell command:
 
 ```bash
     $ php ./vendor/bin/phpunit
 ```
+
+<br>
+
+### License
+The MIT License - Copyright (c) 2016 Krzysztof Piasecki
+
+<br>
+
+### Credits
+
+Gentelella - <a href='https://github.com/puikinsh/gentelella'>Template repository</a>
+
+
+
+
