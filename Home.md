@@ -16,9 +16,9 @@ Gentelella is a free to use Bootstrap admin template developed and maintained by
 
 ### Requirements
 
-- [PHP](http://php.net)
-- [Composer](https://getcomposer.org)
-- [Bower](http://bower.io) 
+- [PHP](http://php.net) - Scripting language that is especially suited to web development
+- [Composer](https://getcomposer.org) - Dependency Manager for PHP
+- [Bower](http://bower.io) - A package manager for the web
 
 <br>
 
@@ -40,12 +40,21 @@ Gentelella is a free to use Bootstrap admin template developed and maintained by
 
 ### Installing and running the application
 
-
 To install and run the application locally execute the shell commands:
 
+**Composer**
 ```bash
 $ composer create-project krzysiekpiasecki/gentelella gentelella
 $ cd gentelella
+$ php bin/console server:run 127.0.0.1:8080 --env=prod
+```
+
+**Git**
+
+```bash
+$ git clone https://github.com/krzysiekpiasecki/Gentelella.git gentelella
+$ cd gentelella
+$ composer install
 $ php bin/console server:run 127.0.0.1:8080 --env=prod
 ```
 
@@ -68,7 +77,6 @@ The MIT License - Copyright (c) 2016 Krzysztof Piasecki
 
 ### Credits
 
-Gentelella - <a href='https://github.com/puikinsh/gentelella'>Template main repository</a>
-
+Gentelella - Admin template developed and maintained by Colorlib and Aigars Silkalns
 
 
