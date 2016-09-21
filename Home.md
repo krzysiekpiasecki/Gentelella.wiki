@@ -14,7 +14,7 @@ Symfony web application with excellent admin template
 
 ### Live demo
 
-[Application live preview](https://gentelella.herokuapp.com/admin/index) is installed on Heroku.
+[Application is installed on Heroku](https://gentelella.herokuapp.com/admin/index)
 
 <br>
 
