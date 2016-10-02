@@ -10,7 +10,9 @@ Symfony web application with excellent admin template
 
 ### Live demo
 
-[Gentelella application is installed on Heroku](https://gentelella.herokuapp.com). To log into the application use credentials: [user, password]
+[Gentelella application is installed on Heroku](https://gentelella.herokuapp.com).
+
+To log into the application use credentials: <strong>admin</strong> <strong>password</strong>
 
 <br>
 
