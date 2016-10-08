@@ -1,18 +1,42 @@
 ### Gentelella
 
-Symfony web application with excellent admin template
+Symfony web application with excellent user template.
 
 <br>
+
+
 
 ![Screenshot](https://github.com/krzysiekpiasecki/Gentelella/blob/master/web/assets/images/screenshot.png)
 
 <br>
 
+### Build Status
+
+[![Build Status](https://travis-ci.org/krzysiekpiasecki/Gentelella.svg?branch=master)](https://travis-ci.org/krzysiekpiasecki/Gentelella)
+
+<br>
 ### Live demo
 
 [Gentelella application is installed on Heroku](https://gentelella.herokuapp.com).
 
-To log into the application use credentials: <strong>admin</strong> <strong>password</strong>
+Credentials: <strong>admin</strong> <strong>password</strong>
+
+<br>
+
+### Main features
+
+Functional:
+
+- User template
+- Log in / Log out
+- Dashboard page (fake)
+- Profile page (fake)
+- Error pages (403, 404, 500)
+
+Non-functional:
+
+- Symfony 3.x full stack web framework
+- bower.json file for front-end dependencies
 
 <br>
 
@@ -25,17 +49,6 @@ To log into the application use credentials: <strong>admin</strong> <strong>pass
 
 <br>
 
-### Inside the application
-
-- Symfony 3.x full stack web framework
-- Managing front-end assets with the Bower manager via bower.json file
-- Generic application layout.
-- Login and logout user from the application.
-- Handling application errors with error templates.
-- Foundation template preview.
-
-
-<br>
 
 ### Installing and running the application
 
