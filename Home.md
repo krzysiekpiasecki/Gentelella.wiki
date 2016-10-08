@@ -1,6 +1,6 @@
 ### Gentelella
 
-Symfony web application with excellent user template.
+Symfony skeleton application based on twitter bootstrap with user account.
 
 <br>
 
@@ -9,17 +9,9 @@ Symfony web application with excellent user template.
 ![Screenshot](https://github.com/krzysiekpiasecki/Gentelella/blob/master/web/assets/images/screenshot.png)
 
 <br>
-
-### Build Status
-
-[![Build Status](https://travis-ci.org/krzysiekpiasecki/Gentelella.svg?branch=master)](https://travis-ci.org/krzysiekpiasecki/Gentelella)
-
-<br>
 ### Live demo
 
-[Gentelella application is installed on Heroku](https://gentelella.herokuapp.com).
-
-Credentials: <strong>admin</strong> <strong>password</strong>
+[See live preview](https://gentelella.herokuapp.com). Credentials: <strong>admin</strong> <strong>password</strong>
 
 <br>
 
@@ -27,7 +19,8 @@ Credentials: <strong>admin</strong> <strong>password</strong>
 
 Functional:
 
-- User template
+- Application template
+- User entity
 - Log in / Log out
 - Dashboard page (fake)
 - Profile page (fake)
@@ -36,7 +29,9 @@ Functional:
 Non-functional:
 
 - Symfony 3.x full stack web framework
-- bower.json file for front-end dependencies
+- Twitter Bootstrap
+- bower.json file
+- Heroku environment
 
 <br>
 
@@ -70,7 +65,6 @@ After starting a HTTP server you can log into an application using given credent
 - user: admin
 - password: password
 
-
 <br>
 
 ### Testing the application
@@ -80,3 +74,8 @@ From the root of the application run the shell command:
 ```bash
 $ php vendor/bin/phpunit
 ```
+
+
+### Build Status
+
+[![Build Status](https://travis-ci.org/krzysiekpiasecki/Gentelella.svg?branch=master)](https://travis-ci.org/krzysiekpiasecki/Gentelella)
