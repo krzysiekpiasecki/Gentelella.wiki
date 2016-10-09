@@ -4,7 +4,7 @@ Symfony skeleton application based on twitter bootstrap with user account.
 
 <br>
 
-![Screenshot](https://github.com/krzysiekpiasecki/Gentelella/blob/master/web/assets/images/screenshot.png)
+![Screenshot](https://github.com/krzysiekpiasecki/Gentelella/blob/master/web/assets/images/screenshot2.png)
 
 <br>
 
@@ -18,28 +18,28 @@ Symfony skeleton application based on twitter bootstrap with user account.
 
 __functional__
 
-- [x] Application template
-- [x] User entity
-- [x] Log in / Log out
-- [x] Dashboard page
-- [x] Profile page
-- [x] Error pages (403, 404, 500)
+- Application template
+- User entity
+- Log in / Log out
+- Dashboard page
+- Profile page
+- Error pages (403, 404, 500)
 
 __non-functional__
 
-- [x] Symfony 3.x full stack web framework
-- [x] Twitter Bootstrap
-- [x] bower.json file
-- [x] Heroku environment
+- Symfony 3.x full stack web framework
+- Twitter Bootstrap
+- bower.json file
+- Heroku environment
 
 <br>
 
 ### Requirements
 
-- [x] MySQL or related
-- [x] PHP
-- [x] Composer
-- [x] Bower
+- MySQL or related
+- PHP
+- Composer
+- Bower
 
 <br>
 
@@ -58,10 +58,19 @@ $ php bin/console fos:user:create admin admin@example.com password --super-admin
 $ php bin/console server:run 127.0.0.1:8080 --env=prod
 ```
 
+<br>
+
+If your installation failed because of sql server you should manually install the assets.
+
+```bash
+$ bower install
+```
+
+
 After starting a HTTP server you can log into an application using given credentials:
 
-- [x] user: admin
-- [x] password: password
+- user: admin
+- password: password
 
 <br>
 
