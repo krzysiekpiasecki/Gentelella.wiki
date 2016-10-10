@@ -20,7 +20,9 @@ __functional__
 - User account
 - Log in / Log out
 - Dashboard page
-- Profile page
+- Profile page,
+- Contacts page,
+- Calendar page,
 - Error pages (403, 404, 500)
 
 __non-functional__
