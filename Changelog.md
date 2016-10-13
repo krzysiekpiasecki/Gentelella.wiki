@@ -1,5 +1,16 @@
 # Changelog
 
+#### Version 2.1.0
+- Calendar page,
+- Contacts page.
+
+#### Version 2.0.0
+- Redesign of application,
+- Integration with UserBundle
+- Implementation of Log in / Log out
+- Functional tests.
+
+
 #### Version 1.3.1
 - Fix 404 eror (gauge.js) on pages index, index3
 
@@ -45,6 +56,5 @@
 - Update to next minor release
 
 #### Version 2.x
-- Integration with UserBundle
 - Integration with MenuBundle
 - Integration with Gravatar.com
