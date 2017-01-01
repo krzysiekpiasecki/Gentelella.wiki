@@ -1,5 +1,8 @@
 # Changelog
 
+### Dev-master
+- Fix invalid HTML attr
+
 #### Version 2.1.0
 - Calendar page,
 - Contacts page.
