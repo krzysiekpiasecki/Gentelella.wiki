@@ -1,7 +1,9 @@
 # Changelog
 
-### Dev-master
-- Fix invalid HTML attr
+#### Version 2.1.1
+- File permission #44
+- Ignoring Heroku parameter file #45   
+
 
 #### Version 2.1.0
 - Calendar page,
