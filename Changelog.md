@@ -1,7 +1,7 @@
 # Changelog
 
 #### Version 2.1.1
-- File permission (PR #44)
+- File permission change (PR #44)
 - Ignoring Heroku parameter file (PR #45)   
 
 
