@@ -52,3 +52,5 @@ $ composer test
 $ php bin/console fos:user:create
 $ php bin/console server:run 127.0.0.1:8080 --env=prod
 ```
+
+[See the INSTALL.md file](https://github.com/krzysiekpiasecki/Gentelella/blob/master/INSTALL.md)
