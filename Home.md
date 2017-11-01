@@ -11,7 +11,9 @@ A Symfony skeleton application with user account functionality based on the Twit
 
 ### Live demo
 
-[Gentelella on Heroku](https://gentelella.herokuapp.com)
+[Gentelella has been installed on Heroku cloud](https://gentelella.herokuapp.com)
+
+Application has been deployed with credentials: __admin__ __password__
 
 <br>
 
