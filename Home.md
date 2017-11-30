@@ -13,7 +13,7 @@ A Symfony skeleton application with user account functionality based on the Twit
 
 [Gentelella has been installed on Heroku cloud](https://gentelella.herokuapp.com)
 
-Application has been deployed with credentials: __admin__ __password__
+Application has been deployed with credentials: ```admin``` ```password```
 
 <br>
 
