@@ -28,7 +28,7 @@ __functional__
 
 __non-functional__
 
-- Symfony 3.x full stack web framework
+- Symfony 3.4.x full stack web framework
 - Application templates based on the Twitter Bootstrap and Gentelella template
 - bower.json file
 
@@ -52,7 +52,7 @@ $ cd gentelella
 $ composer setup
 $ composer test
 $ php bin/console fos:user:create --super-admin
-$ php bin/console server:run 127.0.0.1:8080 --env=prod
+$ php bin/console server:run
 ```
 
 [See the INSTALL.md file](https://github.com/krzysiekpiasecki/Gentelella/blob/master/INSTALL.md)
